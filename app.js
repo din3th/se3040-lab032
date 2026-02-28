@@ -1,1 +1,2 @@
-console.log("Hello from Lab 03!");
+// Added by Thilina J Perera
+console.log("Collaboration works Dude..... hell yeah!");
